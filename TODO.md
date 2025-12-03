@@ -1,0 +1,5 @@
+- [x] Fix field access in pages/api/addSchool.js: formidable returns fields as arrays, so use fields.name[0] instead of fields.name
+- [x] Add try-catch around database insert to catch SQL errors
+- [x] Add error handling for file copy operations
+- [x] Update API response to return detailed error messages on failure
+- [x] Test the save button functionality after changes (server already running on port 3000)
